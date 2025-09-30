@@ -1,0 +1,128 @@
+/* Fondo general (incluye header) */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: url('imagenes/fondo.jpg') repeat;
+}
+
+/* Header */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 20px;
+    background: transparent; 
+    color: #000;
+}
+.autor {
+    font-size: 12px;
+    color: #000000;
+    background-color: white;
+    padding: 5px;
+    float:right;
+}
+.logo {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%; 
+}
+.autor {
+    font-size: 12px;
+    color: #222;
+}
+
+/* Línea divisoria */
+.linea {
+    border: none;
+    height: 2px;
+    background-color: #333;
+    margin: 0;
+}
+
+/* Introducción */
+.intro {
+    padding: 20px;
+    text-align: left;
+    max-width: 730px;
+    margin: 0 auto;     /* centra el contenedor horizontalmente */
+}
+
+/* Tarjetas con flexbox */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 20px auto;   /* arriba/abajo 20px, centrado horizontal */
+    flex-wrap: wrap;
+    border: 3px solid #000;
+    padding: 20px;       /* espacio interno para que no peguen las tarjetas al borde */
+    max-width: 680px;    /* limita el ancho del contenedor */
+    
+}
+.card {
+    background: white;
+    padding: 5px;
+    border: 1px solid #7e7d7d;
+    width: 200px;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.2); /* sombra */
+    text-align: center;
+}
+.card img {
+    width: 80px;
+    margin-bottom: 10px;
+}
+
+
+/* Imagen de casa con sombra */
+.imagen-casa {
+    text-align: center;
+    margin: 20px;
+}
+.imagen-casa img {
+    width: 300px;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.9);
+}
+
+/* Resumen */
+.resumen {
+    background: #ffffff;
+    padding: 20px;
+    text-align: center;
+    border-top: 2px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.9);
+}
+.deWeb{
+    background: white;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.9);
+    color:#00adf0;
+}
+.subCardHTML{
+    background-color: #c54a29;
+    color: #eee;
+    margin: 0;
+    padding:10px;
+}
+.subCardCSS{
+    background-color: #2663d3;
+    color: #eee;
+    margin: 0;
+    padding:10px;
+}
+.subCardJS{
+    background-color: #55a046;
+    color: #eee;
+    margin: 0;
+    padding:10px;
+}
+.definiciones{
+    padding: 20px;
+    text-align: left;
+    max-width: 730px;
+    margin: 0 auto;
+    color: #000;  
+}
+.texto{
+    text-align: left;
+}
